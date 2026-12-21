@@ -1,4 +1,4 @@
-*This project has been created as part of the 42 curriculum by lurossi and teammates.*
+*This project has been created as part of the 42 curriculum by lurossi and lmezzaba.*
 
 # treenity
 
